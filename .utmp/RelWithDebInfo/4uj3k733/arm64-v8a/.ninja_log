@@ -1,0 +1,12 @@
+# ninja log v5
+43	478	7756608455677849	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	d24b6e8038bd3ede
+479	661	7756608457589606	B:/Unity Projects/Apple of Fortune/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/4uj3k733/obj/arm64-v8a/libswappywrapper.so	ee470468ee9b12c9
+17	1293	7756608463875325	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	819581ec7ec2bde7
+13	1309	7756608463925318	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	c8dd469631c1b430
+5	1318	7756608464075311	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	e14f9f2f56246dc3
+37	1329	7756608464115301	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	5c2e5729324336db
+0	1373	7756608464675316	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	bb06069e31c5f971
+29	1520	7756608466195292	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	de1ed53481d0f343
+23	1538	7756608466355286	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	4a3479c6b4f02867
+9	1617	7756608467095293	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	f2390d2b623b77c9
+1618	1755	7756608468625302	B:/Unity Projects/Apple of Fortune/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/4uj3k733/obj/arm64-v8a/libgame.so	8c6154cac7acc9a9
